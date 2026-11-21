@@ -11,13 +11,13 @@ If you roll multiple dice at the same time you still need to be within reach for
 ### Martial Tree Requirement
 The Blade Dancer trees skills can only be used whiles duel wielding two weapons.
 
-|     | Blade Dancer                                                                                                                                        |
-| --- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1   | You may add your duelist modifier when rolling a dexterity saving throw.                                                                            |
-| 2   | Moving through allies and enemies does not count as difficult terrain.                                                                              |
-| 3   | Whenever you take an Attack action you can roll an additional attack.                                                                               |
-| 4   | When you take damage you can use your reaction to move 10ft without triggering a opportune attack. You can do this equal to your Proficiency bonus. |
-| 5   | Whenever you make a meele attack you can also target another additional target within 5ft with the same attack.                                     |
+|     | Blade Dancer                                                                                                                                                      |
+| --- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | You may add your duelist modifier when rolling a dexterity saving throw.                                                                                          |
+| 2   | Moving through allies and enemies does not count as difficult terrain.                                                                                            |
+| 3   | Whenever you take an Attack action you can roll an additional attack.                                                                                             |
+| 4   | When you take damage you can use your reaction to move 10ft without triggering a opportune attack. You can do this equal to your Proficiency bonus per long rest. |
+| 5   | Whenever you make a meele attack you can also target another additional target within 5ft with the same attack.                                                   |
 
 
 ### Martial Ability: Blade Storm

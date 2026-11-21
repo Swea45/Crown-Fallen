@@ -2,6 +2,8 @@
 ## To Do
 * How to handle equipment and objects when starting
 * Basic features need more support features.
+* Bonus action to equip a weapon, swap weapon or reload.
+* When saving throws with changing Values, do it when cast and DC is set until effect ends. 
 
 
 
@@ -22,4 +24,4 @@
 * Bigger spells need to be channel and pick a target. When channeling a character picks what spell they start to channel, the spellslot is not consumed until the spell is cast. Channeling takes a bonus action to start and players can not move while channeling. When starting the channel with a spell that have a target the target needs to be picked when casting. When targeting, you can target a creature, object or place on the ground, if the target moves so dose your target, if the target is a spot on the ground you still need to cast it there even if the targets inside the area have moved or a friendly have moved inside the affected area. 
 	Can i chose to end the channeling? dose it cost the spell slot and you only keep it if you been interrupted by other sources? Or is it fine that you can end it without cost or will this become spamming of Channeling of spells?
 
-* Death Saving throws, allowing the player to have more of actions while 0 hp, some thing like darkest dungeon. When hitting 
+* Bonus action to equip a weapon, swap weapon or reload.

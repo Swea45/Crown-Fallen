@@ -88,7 +88,7 @@ At 1st and 6th level, pick one martial disciplines and add the sub trees to skil
 * [[Spellblade]]
 * [[Void Knight]]
 * [[Brawler]]
-* Archer (Range)
+* [[Horizon Hunter]]
 * [[Siegebreaker]]
 * [[Aesthetic Path]]
 

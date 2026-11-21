@@ -22,5 +22,5 @@ Whenever you do this or use your reaction as a echo dies you can create a 10ft r
 
 ### Martial Ability: Echos of the void
 You become proficient in deception.
-Your echos can speak and carry smaller objects. 
+Your echos can speak in the languages you know and carry smaller objects. 
 You can have a additional echo, and echos can move within 60ft of you.

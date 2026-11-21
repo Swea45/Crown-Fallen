@@ -18,3 +18,4 @@ The deck is fully shuffled and reset during a long rest, and all Exhaustion is r
 - Add abilities that modify the deck (remove low numbers, add extra copies of certain numbers).  
 - Add skills that manipulate the top of the deck or return discarded cards.  
 - Add skills that change where drawn cards go (back to draw pile, top of deck, etc.).
+- Try to force another to use your top card. Wisdom DC ?
