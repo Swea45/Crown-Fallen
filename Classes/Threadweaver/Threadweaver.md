@@ -51,7 +51,7 @@ You can chose nonmagical equipment worth 100 gold or pick from the options bello
  * Bedroll
 
 ## Energy Deck
-You draw a card whenever instead of rolling a d20 or whenever a ability calls for it. 
+Whenever you would roll a d20 or a ability calls for it, draw a card.
 
 A deck of cards determines how well a character performs a task. The starting deck contains 20 cards numbered 1 to 20.  
 #### Drawing a Card
@@ -78,7 +78,7 @@ You start with two initial Weave ability's:
 ***Returning favor.*** Whenever you discard a card you can spend 4 Weave to put it on the bottom of your library. 
 
 ## Diverging path
-Starting at level 2 when a enemy roll an attack, ability or saving throw. As a reaction you can change the roll to draw from your deck. If you do it before the roll spend 1 Weave to replace the roll, when doing it after the roll spend 4 weave. 
+Starting at level 2 when a enemy roll an attack, ability or saving throw. As a reaction you can change the roll to replace it with a draw from your deck. If you do it before the roll spend 1 Weave to replace the roll, or when doing it after the roll spend 4 weave. 
 ## Ability Score Improvement
 (How Ability Scores work might change)
 When you reach 4th level, and again at 8th, 12th, 16th and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal you can’t increase an ability score above 20 using this feature. 
@@ -87,7 +87,7 @@ Starting from level 5, once per turn when dealing damage to a player with a weap
 
 ## Unavoidable Truth
 At level 7 you can see multiple paths revealed, using weave to pick the outcome you want. Before drawing a card you can chose to draw additional cards, spending 1 additional weave per card, reveal all cards at the same time, then pick one of them as your result. Then discard all revealed cards. 
-
+You can use this equal to your proficiency modifier per long rest. 
 ## Reweaving
 From level 10, you can take a minute to channel energy into your body. Spend 3 Weave and declare a number between 1 and 20. Then reveal the top card of the deck. If the chosen number is lower than the card's value, you replenish Weave equal to the chosen number.
 

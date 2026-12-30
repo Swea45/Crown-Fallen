@@ -3,7 +3,7 @@ Diviners are future tellers, star readers and prophets. Moving through the world
 ## Level 3
 After reaching level 3, add 3 hidden tarot cards. 
 
-When every a hidden tarot card is revealed, draw a card from the tarot library and add its effect to the result, then discard the hidden tarot card and shuffle the tarot card into the tarot library. 
+When ever a hidden tarot card is revealed, draw a card from the tarot library and add its effect to the result, then discard the hidden tarot card and shuffle the tarot card into the tarot library. 
 
 If you would reveal multiple cards together with a tarot card, add all other cards on the bottom of your library before resolving the tarot card. Advantage/Disadvantage still adds a card when drawing.
 If multiple tarot cards would be revealed of ether drawing from a tarot effect or another ability, put the new tarot card becomes discarded. If multiple would be revealed at the same time draw only one tarot card. 
@@ -21,7 +21,7 @@ If multiple tarot cards would be revealed of ether drawing from a tarot effect o
 
 | 0   | The Fool           | Roll a d20 and use that as the result.                                                                                                                                                      | +   |
 | --- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
-| 1   | The Magician       | Draw a card, then any 3rd level spell with a cast time of one action. The spell slot dose not consume a spell slot or any consumables.                                                      | +   |
+| 1   | The Magician       | Draw a card, then cast any 3rd level spell with a cast time of one action. The spell slot dose not consume a spell slot or any consumables.                                                 | +   |
 | 2   | The High Priestess |                                                                                                                                                                                             |     |
 | 3   | The Empress        |                                                                                                                                                                                             |     |
 | 4   | The Emperor        | Draw a card and dubble the result.                                                                                                                                                          |     |
@@ -34,11 +34,11 @@ If multiple tarot cards would be revealed of ether drawing from a tarot effect o
 | 11  | Justice            | Draw a card, the card becomes a 10.                                                                                                                                                         | n   |
 | 12  | The Hanged Man     | Draw a card, for the next hour, gravity dose not effect you.                                                                                                                                | n   |
 | 13  | Death              | Draw a card, the becomes 21 - the result of the card.                                                                                                                                       | n   |
-| 14  | Temperance         | Draw a card, lose life equal to the card and 20, the card becomes a 20.                                                                                                                     |     |
+| 14  | Temperance         | Draw a card, lose life equal to the diffrence between the card and 20, the card becomes a 20.                                                                                               |     |
 | 15  | The Devil          | Draw a card, the result becomes 19, the next time you would draw the result becomes a 1.                                                                                                    | +   |
-| 16  | The Tower          | Draw a card, then discard the top half, rounded up, of your library.                                                                                                                        | -   |
-| 17  | The Star           | Draw a card, regain weave equal to the result                                                                                                                                               | n   |
-| 18  | The Moon           | Chose a number between 1 and 20, the draw a card, if the chosen number is below                                                                                                             |     |
-| 19  | The Sun            | Draw a card, the card becomes a 20                                                                                                                                                          | +   |
+| 16  | The Tower          | Draw a card, then discard the top half of your library, rounded up.                                                                                                                         | -   |
+| 17  | The Star           | Draw a card, regain weave equal to the result.                                                                                                                                              | n   |
+| 18  | The Moon           | Chose a number between 1 and 20, the draw a card, if the chosen number is below the card use the chosen number as the result other wise the result becomes a 1.                             | -   |
+| 19  | The Sun            | Draw a card, the card becomes a 20.                                                                                                                                                         | +   |
 | 20  | Judgment           | Chose a card from the discard pile as the result, then add it to the bottom of your deck instead of returning it to the discard pile. If the discard pile is empty the result count as a 1. | +   |
 | 21  | The World          | Draw a card, the card becomes a 20. Then shuffle your deck, you gain no exhaustion.                                                                                                         | ++  |
