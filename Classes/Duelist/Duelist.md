@@ -52,12 +52,11 @@ Some have walked this path for years, shaped by hard-earned experience, while ot
 ### Quick Build
 
 # Class Features
-As a duelist, you gain the following class features
+As a duelist, you gain the following class features.
 
 ### Basic Features: 5
-### Hit Points
-Hit points are calculated using the your hit dice, each class starts with a d6 and can be improved using basic features. At first level you get the max of your hit dice and after that you can roll your dice and use the result or use the average of the dice. You have an 
-amount of hit dice equal to your class level.
+
+![[Character Modifiers#Hit Points]]
 
 ### Proficiencies
 **Saving Throws:** Strength, Intuition

@@ -1,2 +1,3 @@
 - [[Duelist]]
 - [[Conjurer]]
+- [[Threadweaver]]

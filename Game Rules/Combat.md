@@ -27,6 +27,9 @@ A character may move up to their movement speed on their turn. If the character 
 
 When using multiple movement types, the total distance moved cannot exceed the highest speed used, and no individual movement type can exceed its own speed.
 
+-- ide
+movement is full sprint during a turn, characters have strides and feats. Each stride is a straight line, characters can have multiple strides, each stride can be any length and the combined length of all strides cant be longer then the characters feat. 
+
 ### *Example:*
 *If a character has a movement speed of **40 ft** and a climbing speed of **20 ft**, they may:*
 - *Move **20 ft** on the ground and climb **20 ft** (total 40 ft).*

@@ -19,6 +19,15 @@ Character modifier + (Proficiency * 2)
 
 
 ## Health and Death
+
+#### Hit Points
+Your maximum hit points are determined by your class Hit Die. Each class starts with a **d6 Hit Die**, which can be improved through Basic Features.
+
+At 1st level, your maximum hit points are equal to the highest possible result of your Hit Die.
+
+Whenever you gain a level, you can choose to either roll your Hit Die and add the result to your maximum hit points, or take its average value instead.
+
+You have a number of Hit Dice equal to your class level.
 #### Player Health
 Each player character starts with a D6 as there hit dice, witch can be upgraded using [[Features#Basic Features|Basic Features]]. 
 * For the first level you get the max amount of your hit dice 

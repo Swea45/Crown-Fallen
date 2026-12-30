@@ -59,9 +59,8 @@ To make a conjurer quickly you can follow these suggestions. First, Intelligens 
 As a conjurer, you gain the following class features.
 
 ### Basic Features: 1
-### Hit Points
-Hit points are calculated using the your hit dice. At first level you get the max of your hit dice and after that you can roll your dice and use the result or use the average of the dice. You have an 
-amount of hit dice equal to your class level.
+
+![[Character Modifiers#Hit Points]]
 
 ### Proficiencies
 **Saving Throws:** Strength, Intelligence
@@ -122,7 +121,7 @@ Using the optional feats rule, you can forgo taking this feature to take a feat 
 ## Battle Focus
 Beginning at 5th level, you can use an action to enter a **Focused State**.
 
-While in this state, you can make two attacks or spell attacks using our action. The Focused State lasts for 1 minute and requires concentration to maintain.
+While in this state, you can make two attacks or spell attacks using your action. The Focused State lasts for 1 minute and requires concentration to maintain.
 
 You can enter this state a number of times equal to your proficiency modifier per long rest.
 
