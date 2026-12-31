@@ -126,10 +126,3 @@ From level 14 you can take a action to intimidate any opponents 30ft from you. E
 During combat each creature can re roll the check at the end of there turn. 
 ## Crownbreaker
 At 20th level, when rolling for initiative you can roll a second time to have a second turn during combat, only you can be a member of this group. You can only use this once per long rest.
-
-
-
-## Spacial Duel (Sub class ability?)
-Beginning at 6th level you can use your bonus action to force one creature 5 feet from you of the same size as you or one size larger to a separate dimension until the end of your next turn. When you return you both enter an unoccupied space close to where you disappeared.
-
-The dimension is a 30 feet radius arena, when you and the creature are in this separate space no other creature can interact with you or the creature until you return. You can use this ability equal to your proficiency modifier per long rest. 

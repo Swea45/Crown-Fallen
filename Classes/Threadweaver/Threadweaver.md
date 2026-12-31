@@ -78,7 +78,7 @@ You start with two initial Weave ability's:
 ***Returning favor.*** Whenever you discard a card you can spend 4 Weave to put it on the bottom of your library. 
 
 ## Diverging path
-Starting at level 2 when a enemy roll an attack, ability or saving throw. As a reaction you can change the roll to replace it with a draw from your deck. If you do it before the roll spend 1 Weave to replace the roll, or when doing it after the roll spend 4 weave. 
+Starting at level 2 when a enemy roll an attack, ability or saving throw. As a reaction you can change the roll to replace it with a draw from your deck. If you do it before the roll spend 1 Weave to replace the roll, or when doing it after the roll but before knowing the outcome by spending 4 weave. 
 ## Ability Score Improvement
 (How Ability Scores work might change)
 When you reach 4th level, and again at 8th, 12th, 16th and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal you can’t increase an ability score above 20 using this feature. 

@@ -3,7 +3,7 @@ Each player character and creature has five basic abilities, each with a value r
 * Strength - Str
 * Dexterity - Dex
 * Intelligence
-* Intuition
+* Intuition -
 * Charisma - Cha
 
 To calculate an ability’s modifier, use the following formula:
